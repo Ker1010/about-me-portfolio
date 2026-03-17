@@ -48,7 +48,7 @@ export const PROJECTS_DATA: Project[] = [
     description: "High-precision weather radar & warning system for Malaysia. Real-time weather updates with interactive maps and alerts.",
     tech: ["Vite", "TypeScript", "MapLibre GL"],
     link: "https://mywx.kerserver.org",
-    github: "#",
+    github: "https://github.com/Ker1010/MyWeatherWx",
     image: "/images/projects/myweatherwx.png"
   },
   {
