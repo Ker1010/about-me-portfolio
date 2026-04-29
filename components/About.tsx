@@ -22,6 +22,7 @@ export const About: React.FC = () => {
                    <img 
                     src="https://picsum.photos/800/1000?grayscale" 
                     alt="Profile" 
+                    loading="lazy"
                     className="w-full h-full object-cover rounded-[2rem] filter grayscale group-hover:grayscale-0 transition-all duration-700 transform group-hover:scale-105"
                    />
                 </div>

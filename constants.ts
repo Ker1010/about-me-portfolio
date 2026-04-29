@@ -3,7 +3,7 @@ import { Experience, Project, Skill } from './types';
 export const SITE_CONFIG = {
   name: "Ker",
   title: "Full Stack Engineer",
-  email: "kermenglee@gmail.com",
+  email: "contact@kerserver.org",
   github: "https://github.com/ker1010",
   linkedin: "https://linkedin.com/in/ker-lee-meng-30734431b", // Empty for now
 };

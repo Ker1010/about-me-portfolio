@@ -1,5 +1,6 @@
 import React from 'react';
-import { ExternalLink, Github, ArrowUpRight } from 'lucide-react';
+import { ExternalLink, ArrowUpRight } from 'lucide-react';
+import { Github } from './Icons';
 import { RevealOnScroll } from './RevealOnScroll';
 import { PROJECTS_DATA } from '../constants';
 
@@ -23,6 +24,7 @@ export const Projects: React.FC = () => {
                   <img 
                     src={project.image} 
                     alt={project.title} 
+                    loading="lazy"
                     className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700"
                   />
                   <div className="absolute top-4 right-4 flex gap-2 z-20 opacity-0 group-hover:opacity-100 transform translate-y-2 group-hover:translate-y-0 transition-all duration-300">

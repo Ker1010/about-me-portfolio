@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
-import { ArrowRight, Github, Linkedin, Mail, ChevronDown } from 'lucide-react';
+import { ArrowRight, Mail, ChevronDown } from 'lucide-react';
+import { Github, Linkedin } from './Icons';
 import { SITE_CONFIG } from '../constants';
 
 export const Hero: React.FC = () => {
@@ -11,11 +12,11 @@ export const Hero: React.FC = () => {
 
   return (
     <section id="home" className="min-h-screen flex items-center justify-center relative overflow-hidden pt-20">
-      {/* Subtle Gradient Background */}
+      {/* Subtle Gradient Background - optimized for iOS Safari */}
       <div className="absolute inset-0 -z-10 bg-background">
-        <div className="absolute top-0 left-1/4 w-[500px] h-[500px] bg-blue-200/40 rounded-full blur-[120px] animate-blob mix-blend-multiply"></div>
-        <div className="absolute top-0 right-1/4 w-[500px] h-[500px] bg-purple-200/40 rounded-full blur-[120px] animate-blob animation-delay-2000 mix-blend-multiply"></div>
-        <div className="absolute -bottom-32 left-1/3 w-[600px] h-[600px] bg-pink-100/50 rounded-full blur-[100px] animate-blob animation-delay-4000 mix-blend-multiply"></div>
+        <div className="absolute top-0 left-1/4 w-[500px] h-[500px] bg-blue-200/30 rounded-full blur-[80px] animate-blob" style={{ transform: 'translateZ(0)' }}></div>
+        <div className="absolute top-0 right-1/4 w-[500px] h-[500px] bg-purple-200/30 rounded-full blur-[80px] animate-blob animation-delay-2000" style={{ transform: 'translateZ(0)' }}></div>
+        <div className="absolute -bottom-32 left-1/3 w-[600px] h-[600px] bg-pink-100/40 rounded-full blur-[80px] animate-blob animation-delay-4000" style={{ transform: 'translateZ(0)' }}></div>
       </div>
 
       <div className="container mx-auto px-6 text-center z-10 max-w-4xl">
