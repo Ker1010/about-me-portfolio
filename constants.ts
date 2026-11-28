@@ -34,30 +34,29 @@ export const EXPERIENCE_DATA: Experience[] = [
 
 export const PROJECTS_DATA: Project[] = [
   {
-    id: 6,
-    title: "Discord Sync Bot with Auto-Translate",
-    description:
-      "A Discord bot that syncs messages between apps, processes embeds, and automatically translates messages using AI models.",
-    tech: ["Python", "discord.py", "MySQL", "AI Translation API"],
-    github: "#",
-    image: "https://picsum.photos/600/400?random=16"
-  },
-  {
-    id: 2,
+    id: 1,
     title: "MyWeatherWX",
-    description: "High-precision weather radar & warning system for Malaysia. Real-time weather updates with interactive maps and alerts.",
-    tech: ["Vite", "TypeScript", "MapLibre GL"],
+    description:
+      "High-precision real-time weather radar, lightning tracking, and MET Malaysia warning system with interactive geospatial visualization.",
+    tech: ["TypeScript", "Vite", "MapLibre GL", "Cloudflare Workers"],
     link: "https://mywx.kerserver.org",
-    github: "https://github.com/Ker1010/MyWeatherWx",
     image: "/images/projects/myweatherwx.png"
   },
   {
-    id: 5,
-    title: "Chat Management System",
+    id: 2,
+    title: "HeartBridge",
     description:
-      "A live chat platform for Chating using ASP.NET Core + AI, featuring real-time chat, user management, and message syncing.",
-    tech: ["ASP.NET", "Telegram", "SQL Server"],
-    image: "https://picsum.photos/600/400?random=15"
+      "Native macOS & watchOS companion app streaming live Apple Watch heart rate data via Bonjour local networking into a floating Liquid Glass desktop widget.",
+    tech: ["Swift", "SwiftUI", "HealthKit", "Bonjour"],
+    image: "/images/projects/heartbridge.png"
+  },
+  {
+    id: 3,
+    title: "VatATC",
+    description:
+      "Real-time air traffic control voice streaming and local AI speech-to-text transcription pipeline powered by WebSockets and Whisper.",
+    tech: ["TypeScript", "AI Training", "WebSocket", "Whisper AI"],
+    image: "/images/projects/vatatc.png"
   }
 ];
 
