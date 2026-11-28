@@ -22,8 +22,8 @@ export const Hero: React.FC = () => {
       <div className="container mx-auto px-6 text-center z-10 max-w-4xl">
         <div className={`transition-all duration-1000 delay-100 transform ${loaded ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'}`}>
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/50 backdrop-blur-md border border-white/20 shadow-sm mb-8">
-             <span className="w-2 h-2 rounded-full bg-yellow-500 animate-pulse"></span>
-             <span className="text-sm font-medium text-tertiary">Available for Work Soon</span>
+             <span className="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
+             <span className="text-sm font-medium text-tertiary">Available for Work</span>
           </div>
         </div>
         
